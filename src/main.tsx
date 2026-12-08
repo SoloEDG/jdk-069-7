@@ -1,6 +1,9 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Studio } from './app/Studio';
-import './app/studio.css';
+import { CircuitStudio } from './features/circuit/ui/CircuitStudio';
 
-createRoot(document.getElementById('root')!).render(<StrictMode><Studio /></StrictMode>);
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <CircuitStudio />
+  </StrictMode>,
+);
